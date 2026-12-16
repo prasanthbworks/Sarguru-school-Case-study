@@ -1,5 +1,5 @@
 # School app for Sri Sarguru
-
+School app, payroll first: [school-app](school-app/)
 Requirements work for a school-owned app at Sri Sarguru Matriculation School, Theethipalayam, Coimbatore. Payroll comes first and goes live in January 2027. Nothing in this folder is code. It is everything that was settled before the build started.
 
 The school website, the first project for the same school, is documented at the root of this repository.
