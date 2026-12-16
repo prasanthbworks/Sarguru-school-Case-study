@@ -1,5 +1,4 @@
 # School app for Sri Sarguru
-School app, payroll first: [school-app](school-app/)
 Requirements work for a school-owned app at Sri Sarguru Matriculation School, Theethipalayam, Coimbatore. Payroll comes first and goes live in January 2027. Nothing in this folder is code. It is everything that was settled before the build started.
 
 The school website, the first project for the same school, is documented at the root of this repository.
@@ -30,9 +29,9 @@ Salary is where the time goes. Once a month the office prints the punch report f
 
 | File | What it is |
 | --- | --- |
-| [docs/Sarguru-Screens-v4.pdf](docs/Sarguru-Screens-v4.pdf) | 22 screens: 15 for payroll and staff, 7 for the modules that follow |
-| [docs/Sarguru-Payroll-FRD-v1.2-public.pdf](docs/Sarguru-Payroll-FRD-v1.2-public.pdf) | Functional requirements, public edition (59 pages): the business flow, roles and access, 72 payroll requirements screen by screen, 28 pay rules, non-functional requirements, go-live plan and a decision log |
-| [docs/Sarguru-Payroll-Test-Scenarios-v1.0.pdf](docs/Sarguru-Payroll-Test-Scenarios-v1.0.pdf) | 115 test scenarios across 10 sections, mapped back to the requirements |
+| [docs/Sarguru-Screens-v4.pdf](school-app/docs/Sarguru-Screens-v4.pdf) | 22 screens: 15 for payroll and staff, 7 for the modules that follow |
+| [docs/Sarguru-Payroll-FRD-v1.2-public.pdf](school-app/docs/Sarguru-Payroll-FRD-v1.2-public.pdf) | Functional requirements, public edition (59 pages): the business flow, roles and access, 72 payroll requirements screen by screen, 28 pay rules, non-functional requirements, go-live plan and a decision log |
+| [docs/Sarguru-Payroll-Test-Scenarios-v1.0.pdf](school-app/docs/Sarguru-Payroll-Test-Scenarios-v1.0.pdf) | 115 test scenarios across 10 sections, mapped back to the requirements |
 
 ## How payroll works in the new app
 
